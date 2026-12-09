@@ -1,0 +1,5 @@
+name = "LambdaShallow"
+defaultTargets = ["LambdaShallow"]
+
+[[lean_lib]]
+name = "LambdaShallow"
